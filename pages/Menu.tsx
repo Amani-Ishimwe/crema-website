@@ -36,14 +36,14 @@ const Menu: React.FC = () => {
           >
             Taste The <br /> <span className="font-light italic text-primary/70">Terroir.</span>
           </motion.h1>
-          <motion.p
+          {/* <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.6 }}
             className="text-xl font-light text-primary/60 max-w-xl mx-auto"
           >
             Small batches. Thoughtful sourcing. <br /> Simplicity on a plate.
-          </motion.p>
+          </motion.p> */}
         </div>
       </section>
 
