@@ -37,7 +37,7 @@ const Home: React.FC = () => {
                   CREMA<br />
                   <span className="font-light italic ml-4 text-primary/80">Garden</span>
                 </h1>
-                <p className="text-xl md:text-2xl font-light text-primary/70 max-w-lg leading-relaxed mb-12 ml-2">
+                <p className="text-xl md:text-2xl font-light text-primary/70 max-w-lg leading-relaxed mb-12 ml-2 font-display">
                   A sanctuary in Musanze where specialty coffee meets the wild serenity of the Virungas.
                 </p>
 
