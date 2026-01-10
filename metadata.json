@@ -1,0 +1,8 @@
+
+{
+  "name": "Crema Musanze - Specialty Coffee & Garden Oasis",
+  "description": "Musanze's premier specialty coffee spot and community hub, serving handcrafted Rwandan coffee and fresh food in a serene garden oasis near Volcanoes National Park.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
